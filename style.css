@@ -543,3 +543,172 @@ body {
   border-radius: 6px;
   cursor: pointer;
 }
+
+@media (max-width: 600px) {
+  .room {
+    padding: 20px 12px 36px;
+    gap: 16px;
+  }
+
+  .header h1 {
+    font-size: 1.65rem;
+  }
+
+  #statusText {
+    font-size: 0.875rem;
+    line-height: 1.4;
+  }
+
+  .controls {
+    width: 100%;
+    padding: 10px;
+    gap: 8px;
+  }
+
+  .controls > button {
+    flex: 1 1 calc(50% - 8px);
+    padding: 8px 10px;
+  }
+
+  .finish-picker {
+    flex: 1 1 100%;
+    justify-content: center;
+    margin: 0;
+  }
+
+  .finish-picker .swatch {
+    flex: 0 0 22px;
+  }
+
+  .controls #resetBtn {
+    flex-basis: 100%;
+  }
+
+  .desk-scene {
+    margin-top: 4px;
+  }
+
+  .table-items {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    align-items: end;
+    justify-items: center;
+    height: clamp(130px, 42vw, 170px);
+    padding: 0 4px;
+  }
+
+  .lamp {
+    width: 100%;
+  }
+
+  .lamp-shade {
+    width: clamp(42px, 14vw, 58px);
+    height: clamp(24px, 8vw, 30px);
+  }
+
+  .lamp-arm {
+    height: clamp(48px, 18vw, 75px);
+  }
+
+  .lamp-base {
+    width: clamp(38px, 12vw, 48px);
+  }
+
+  .screen {
+    width: clamp(76px, 25vw, 120px);
+    height: clamp(54px, 16vw, 84px);
+  }
+
+  .screen-text {
+    font-size: clamp(0.65rem, 2.4vw, 0.9rem);
+  }
+
+  .monitor-stand {
+    height: 16px;
+  }
+
+  .monitor-foot {
+    width: clamp(54px, 18vw, 78px);
+  }
+
+  .sticky-note {
+    width: clamp(56px, 18vw, 68px);
+    height: clamp(52px, 17vw, 64px);
+    padding: 5px;
+    font-size: 0.68rem;
+  }
+
+  .desk-body {
+    grid-template-columns: minmax(0, 1fr) minmax(24px, 0.35fr) minmax(0, 1fr);
+    gap: 6px;
+    padding: 0 6px 10px;
+  }
+
+  .drawer-slot {
+    height: 110px;
+  }
+
+  .drawer-inside {
+    inset: 6px;
+    gap: 6px;
+  }
+
+  .drawer-item {
+    padding: 5px 4px;
+    font-size: 0.72rem;
+    line-height: 1.2;
+  }
+
+  .drawer-front {
+    gap: 8px;
+  }
+
+  .drawer-front .handle {
+    width: min(58px, 65%);
+  }
+
+  .drawer-label {
+    font-size: 0.68rem;
+  }
+
+  .drawer-front.open {
+    transform: translateY(58px) scale(1.02);
+  }
+
+  .desk-center {
+    padding-top: 10px;
+  }
+
+  .keyboard {
+    width: 100%;
+    padding: 0 4px;
+  }
+
+  .desk-legs {
+    padding: 0 16px;
+  }
+
+  .leg {
+    height: 80px;
+  }
+}
+
+@media (max-width: 360px) {
+  .room {
+    padding-right: 10px;
+    padding-left: 10px;
+  }
+
+  .controls > button {
+    font-size: 0.78rem;
+  }
+
+  .drawer-label {
+    font-size: 0.62rem;
+  }
+
+  .modal-footer {
+    align-items: flex-start;
+    gap: 10px;
+  }
+}
