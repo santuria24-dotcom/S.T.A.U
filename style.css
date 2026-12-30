@@ -44,6 +44,13 @@ body.night {
   --wood-inside: #2d4631;
 }
 
+.desk-scene[data-finish="red"] {
+  --wood-top: #c96b63;
+  --wood-front: #ad514b;
+  --wood-dark: #7d3432;
+  --wood-inside: #542322;
+}
+
 * {
   box-sizing: border-box;
   margin: 0;
@@ -141,6 +148,7 @@ body {
 .swatch[data-finish="walnut"] { background: #5a3d31; }
 .swatch[data-finish="white"] { background: #f1f5f9; border-color: #94a3b8; }
 .swatch[data-finish="green"] { background: #5f8063; }
+.swatch[data-finish="red"] { background: #ad514b; }
 .swatch.active { box-shadow: 0 0 0 2px var(--accent); }
 
 /* Desk Scene */

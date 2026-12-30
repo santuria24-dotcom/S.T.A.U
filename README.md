@@ -6,7 +6,7 @@ S.T.A.U adalah simulasi meja kerja interaktif yang dibuat menggunakan HTML, CSS,
 
 - Buka atau tutup laci kiri dan kanan secara terpisah maupun bersamaan.
 - Interaksi dengan lampu meja, monitor, keyboard, cangkir kopi, dan sticky note.
-- Pilihan warna meja: oak, walnut, white, dan green.
+- Pilihan warna meja: oak, walnut, white, green, dan merah.
 - Mode malam dan mode siang.
 - Notebook dengan penyimpanan otomatis menggunakan `localStorage`.
 - Tombol reset untuk mengembalikan kondisi meja dan tampilannya ke pengaturan awal.
