@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Interactive Desk — S.T.A.U</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="room" id="room">
+    <header class="header">
+      <h1>Interactive Desk</h1>
+      <p id="statusText">Click the drawers, lamp, mug, or items to interact with the table.</p>
+    </header>
+
+    <!-- Control Bar -->
+    <div class="controls">
+      <button id="toggleAllBtn">Open All Drawers</button>
+      <button id="themeBtn">Night Mode</button>
+      <div class="finish-picker">
+        <span>Wood:</span>
+        <button class="swatch active" data-finish="oak" title="Oak"></button>
+        <button class="swatch" data-finish="walnut" title="Walnut"></button>
+        <button class="swatch" data-finish="white" title="White"></button>
+        <button class="swatch" data-finish="green" title="Green"></button>
+      </div>
+      <button id="resetBtn">Reset</button>
+    </div>
+
+    <!-- Main Desk Scene -->
+    <main class="desk-scene" id="deskScene">
+      <!-- Objects sitting ON the table -->
+      <div class="table-items">
+        <!-- Desk Lamp -->
+        <button class="item lamp" id="lamp" title="Click to toggle lamp">
+          <div class="lamp-glow" id="lampGlow"></div>
+          <div class="lamp-shade"></div>
+          <div class="lamp-arm"></div>
+          <div class="lamp-base"></div>
+        </button>
+
+        <!-- Monitor / Screen -->
+        <button class="item monitor" id="monitor" title="Click to wake/sleep screen">
+          <div class="screen" id="screen">
+            <span class="screen-text" id="screenText">S.T.A.U OS<br><small>Click to sleep</small></span>
+          </div>
+          <div class="monitor-stand"></div>
+          <div class="monitor-foot"></div>
+        </button>
+
+        <!-- Sticky Note -->
+        <button class="item sticky-note" id="stickyNote" title="Click for next reminder">
+          <span id="stickyText">Check drawers!</span>
+        </button>
+
+        <!-- Coffee Mug -->
+        <button class="item mug" id="mug" title="Click to sip or refill">
+          <div class="steam" id="steam">~</div>
+          <div class="mug-body">
+            <div class="coffee-level" id="coffeeLevel"></div>
+          </div>
+          <div class="mug-handle"></div>
+        </button>
+      </div>
+
+      <!-- Tabletop Surface -->
+      <div class="tabletop"></div>
+
+      <!-- Under-desk Body & Drawers -->
+      <div class="desk-body">
+        <!-- Left Drawer -->
+        <div class="drawer-slot">
+          <div class="drawer-inside">
+            <button class="drawer-item" data-msg="You picked up the blue pen! Ready to write.">🖊️ Pen</button>
+            <button class="drawer-item" id="openNotebookBtn">📓 Notebook</button>
+          </div>
+          <button class="drawer-front" id="leftDrawer" aria-expanded="false">
+            <span class="handle"></span>
+            <span class="drawer-label">Left Drawer</span>
+          </button>
+        </div>
+
+        <!-- Center Leg Space -->
+        <div class="desk-center">
+          <div class="desk-back"></div>
+          <div class="keyboard" id="keyboard" title="Click to type">
+            <span></span><span></span><span></span><span></span>
+          </div>
+        </div>
+
+        <!-- Right Drawer -->
+        <div class="drawer-slot">
+          <div class="drawer-inside">
+            <button class="drawer-item" data-msg="You found the spare key. Wonder what it unlocks...">🔑 Key</button>
+            <button class="drawer-item" data-msg="Headphones equipped! Imaginary lo-fi beats playing.">🎧 Audio</button>
+          </div>
+          <button class="drawer-front" id="rightDrawer" aria-expanded="false">
+            <span class="handle"></span>
+            <span class="drawer-label">Right Drawer</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Legs -->
+      <div class="desk-legs">
+        <div class="leg"></div>
+        <div class="leg"></div>
+      </div>
+    </main>
+  </div>
+
+  <!-- Notebook Popup Modal -->
+  <div class="modal-backdrop hidden" id="notebookModal">
+    <div class="modal">
+      <div class="modal-header">
+        <h2>My Desk Notebook</h2>
+        <button id="closeNotebookBtn" class="close-btn">✕</button>
+      </div>
+      <textarea id="notebookArea" placeholder="Write your notes here... (They stay saved in your browser!)"></textarea>
+      <div class="modal-footer">
+        <span id="saveStatus">Saved automatically</span>
+        <button id="clearNotesBtn">Clear Notes</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
